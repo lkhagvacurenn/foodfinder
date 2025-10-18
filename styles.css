@@ -1,0 +1,109 @@
+:root{
+    --background-color:#E4E0EF;
+    --button-color:#473FB5;
+    --logo-font:"Akaya Telivigala",cursive;
+    --image-border:#ADA3D4;
+    --ingredient-bg:#301C17;
+    --ingredient-text:#E4E0EF;
+}
+
+body{
+    background-color: var(--background-color);
+    padding: 0;
+    margin: 0;
+    font-family: var(--logo-font);
+
+}
+.container{
+    max-width: 800px;
+    width: 100%;
+    margin: auto; 
+    padding: 20px;   
+}
+header{
+    margin-top: 20px;
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container{
+    display: flex;
+    width:30%;
+    gap: 5px;
+    align-items: center;
+}
+.logo-container span{
+    font-size: 32px;
+}
+.box{
+    display: flex;
+    gap:5px;
+    height: 28px;
+}
+.search-box{
+    background-color: white;
+    border-radius: 5px;
+    
+    overflow: hidden;
+    padding: 0;
+}
+.search-box input{
+    border: none;
+    outline: none;
+    padding-left: 5px;
+}
+.box i{
+    color: white;
+}
+.box button{
+    background-color: var(--button-color);
+    border:none;
+    height:100%;
+}
+.shuffle-btn{
+    border-radius: 5px;
+}
+.food-container{
+    text-align: center;
+}
+.food-img{
+    width: 300px;
+    object-fit: cover;
+    border: var(--image-border) 3px solid;
+}
+.ingredients-container{
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.ingredient{
+    background-color: var(--ingredient-bg);
+    color:var(--ingredient-text);
+    padding: 3px;
+    border-radius: 5px;
+}
+.instructions{
+    text-align: justify;
+}
+.single-meal-info{
+    border:var(--button-color) 2px dashed;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: start;
+    padding: 0 10px;
+}
+
+@media screen and (max-width:480px){
+    #logo-img{
+        width: 16px;
+        object-fit: cover;
+    }
+    .logo-container span{
+    font-size: 16px;
+    }
+}
