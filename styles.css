@@ -1,6 +1,7 @@
 :root{
     --background-color:#E4E0EF;
-    --button-color:#473FB5;
+    --button-color:#4c45ae;
+    --button-hover:#4136d1;
     --logo-font:"Akaya Telivigala",cursive;
     --image-border:#ADA3D4;
     --ingredient-bg:#301C17;
@@ -42,17 +43,20 @@ header{
     gap:5px;
     height: 28px;
 }
-.search-box{
+#search-box{
     background-color: white;
     border-radius: 5px;
     
     overflow: hidden;
     padding: 0;
 }
-.search-box input{
+#search-input{
     border: none;
     outline: none;
     padding-left: 5px;
+}
+#search-input:focus{
+    background-color: white;
 }
 .box i{
     color: white;
@@ -62,16 +66,21 @@ header{
     border:none;
     height:100%;
 }
-.shuffle-btn{
+.box button:hover{
+    background-color: var(--button-hover);
+}
+#shuffle-btn{
     border-radius: 5px;
 }
-.food-container{
+#food-container{
     text-align: center;
+}
+#food-container img{
+    object-fit: cover;
+    border: var(--image-border) 3px solid;
 }
 .food-img{
     width: 300px;
-    object-fit: cover;
-    border: var(--image-border) 3px solid;
 }
 .ingredients-container{
     padding: 0;
@@ -96,6 +105,39 @@ header{
     margin: 20px;
     text-align: start;
     padding: 0 10px;
+}
+#meal-cards{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.meal-thumb{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px; 
+}
+.meal-thumb:hover{
+    img{
+        opacity: 60%;
+    }
+    h3{
+        display: block;
+    }
+}
+.meal-thumb img{
+    width: 100%;  
+}
+.meal-thumb h3{
+    position: absolute;
+    display: none;
+    font-size: 12px;
+    text-wrap: wrap;
+    white-space: normal; /* allows text to wrap */
+    word-wrap: break-word; /* breaks long words if needed */
+    max-width: 90px; /* limit width so wrapping happens */
 }
 
 @media screen and (max-width:480px){
